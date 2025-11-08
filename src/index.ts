@@ -14,7 +14,7 @@ app.use(middlewareLogResponses);
 app.use("/app", middlewareMetricInc, express.static("./src/app"));
 
 app.get("/api/healthz", handlerReadiness);
-app.get("/api/metrics", handlerMetricInc);
+app.get("/admin/metrics", handlerMetricInc);
 app.get("/api/reset", handlerReset);
 
 app.listen(PORT, () => {
