@@ -15,7 +15,7 @@ app.use("/app", middlewareMetricInc, express.static("./src/app"));
 
 app.get("/api/healthz", handlerReadiness);
 app.get("/admin/metrics", handlerMetricInc);
-app.get("/api/reset", handlerReset);
+app.post("/admin/reset", handlerReset);
 
 app.listen(PORT, () => {
   console.log(`Server is running at http://localhost:${PORT}`);
